@@ -1,0 +1,17 @@
+# Entorns virtuals
+env/
+venv/
+.venv/
+
+# Fitxers de configuració locals
+*.env
+.env.*
+secrets.json
+setupdb.sh
+
+# Backend i Frontend builds
+backend/
+frontend/
+.env
+db_data/
+media/
